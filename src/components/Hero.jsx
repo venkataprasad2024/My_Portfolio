@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 const Hero = () => {
   const handleDownloadResume = () => {
     // Updated direct download link using your new Google Drive file ID
-    const directDownloadUrl = 'https://drive.google.com/file/d/1pnP-iXg4Fg2we-P1WJKxGd9WUHZSXvh2/view';
+    const directDownloadUrl = 'https://drive.google.com/file/d/1BuSJuaLCRQr5K7nIOAq82QdUnoV8LW8d/view';
     
     const link = document.createElement('a');
     link.href = directDownloadUrl;
